@@ -1,0 +1,36 @@
+export interface User {
+  id?: string | null;
+  email?: string | null;
+  password?: string | null;
+  firstName?: string | null;
+  lastName?: string | null;
+  fullName?: string | null;
+  countryCode?: string | null;
+  ISOCode?: string | null;
+  phone?: string | null;
+  activationCode?: string | null;
+  authMethod?: "email" | "google" | "facebook" | "apple" | "github" | "phone";
+  role?: "user" | "therapist" | "therapyCenter" | "superAdmin";
+  isEmailVerified?: boolean;
+  isPhoneVerified?: boolean;
+  isProfileCompleted?: boolean;
+  isNotificationEnabled?: boolean;
+  status?: "active" | "deleted" | "inactive" | "pending" | "blocked";
+  genderPreferences?: string;
+  age?: number | null;
+  imgUrl?: any;
+  dateJoined?: string;
+  isNotificationOn?: boolean;
+  googleId?: string | null;
+  appleId?: string | null;
+  facebookId?: string | null;
+  githubId?: string | null;
+  uniqueId?: string | null;
+  otpExpireAt?: string | null;
+  dateOfBirth?: string | null;
+  experience?: number | null;
+  isActive?: boolean;
+  isStaff?: boolean;
+  createdAt?: string;
+  updatedAt?: string;
+}
